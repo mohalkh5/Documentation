@@ -1,3 +1,5 @@
+Brandon is super cool!
+
 This repo contains the source code for building the CU Research Computing user guide as found at https://curc.readthedocs.io. All user guide builds are available at https://readthedocs.org/projects/curc/.
 
 ## Research Computing User Tutorials
